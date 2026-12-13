@@ -1,4 +1,0 @@
-This is a Brave Rewards publisher verification file.
-
-Domain: sheldonfries.com
-Token: cd324520621ae599681b98a42986132b9592c352ffc3ae35a9e263859a894d3d
