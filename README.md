@@ -2,8 +2,6 @@
 
 This is the source code for my [personal website](https://sheldonfries.com). It's currently a showcase of my past and current projects, plus a blog where I'll mainly post about hockey stuff.
 
-![Sheldon Fries Website Screenshot](/images/site-screenshot.png)
-
 This website was built using [Yevgeniy Brikman's excellent template](https://github.com/brikis98/yevgeniy-brikman-homepage) for [Jekyll](http://jekyllrb.com/) and [GitHub Pages](https://pages.github.com/). Feel free to fork this project or make pull requests.
 
 
