@@ -1,26 +1,26 @@
 ---
-layout: blog
+layout: default
 ---
+{% include topbar.html %}
 
-<article class="post">
-  <nav aria-label="breadcrumb" class="breadcrumb-container">
-    <ol class="breadcrumb">
-      <li class="breadcrumb-item"><a href="/blog">Blog</a></li>
-      <li class="breadcrumb-item active" aria-current="page">{{ page.title }}</li>
-    </ol>
+<div class="layout">
+  <nav class="index toc" aria-label="Contents" hidden>
+    <p class="label small">Contents</p>
+    <ol></ol>
   </nav>
-  <h1>{{ page.title }}</h1>
 
-  <div class="date">
-    {{ page.date | date: "%B %e, %Y" }}
-  </div>
+  <article class="post">
+    <header class="post-head">
+      <p class="kicker small"><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%B %-d, %Y" }}</time>{% if page.kind %} · {{ page.kind }}{% endif %}</p>
+      <h1>{{ page.title }}</h1>
+      {% if page.authors %}<p class="byline small">{{ page.authors }}</p>{% endif %}
+      {% if page.note %}<p class="note small">{{ page.note }}</p>{% endif %}
+    </header>
 
-  <div class="blog-image">
-    <img src="{{ page.thumbnail }}">
-  </div>
+    <div class="prose">
+{{ content }}
+    </div>
 
-  <div class="entry">
-    {{ content }}
-  </div>
-
-</article>
+    <footer class="post-foot small"><a href="/blog/">← All posts</a></footer>
+  </article>
+</div>

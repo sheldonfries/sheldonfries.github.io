@@ -1,34 +1,28 @@
 ---
-layout: blog
+layout: default
+title: Blog
+description: Research write-ups and project notes by Sheldon Fries.
 ---
+{% include topbar.html %}
 
-<div class="posts">
-  {% for post in site.posts %}
-    <article class="post">
-      <div class="row">
-        <div class="col-md-4">
-          <div class="img-container">
-            <img src="{{ post.thumbnail }}">
-          </div>
+<div class="layout">
+  <div aria-hidden="true"></div>
+  <main>
+    <header class="page-head">
+      <h1>Blog</h1>
+      <p>Research write-ups and project notes.</p>
+    </header>
+
+    <ul class="work posts">
+      {% for post in site.posts %}
+      <li>
+        <time class="kind small" datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%b %Y" }}</time>
+        <div>
+          <a href="{{ post.url }}">{{ post.title }}</a>
+          <p>{{ post.description | default: post.excerpt | strip_html | truncatewords: 40 }}</p>
         </div>
-        <div class="col-md-8">
-          <h1 class="post-header"><a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a></h1>
-
-          <div class="entry">
-            <p>
-              {{ post.excerpt | strip_html | truncate: 250, '...' }}
-            </p>
-          </div>
-
-          <div style="margin-top:10px">
-            <a href="{{ site.baseurl }}{{ post.url }}" class="read-more">Read More</a>
-          </div>
-          <span class="mr1 nowrap date-header">
-            <i class="far fa-calendar"></i>
-            <time datetime="{{ post.date | date:"%Y-%m-%d" }}">{{ post.date | date:"%b %d, %Y" }}</time>
-          </span>
-        </div>
-      </div>
-    </article>
-  {% endfor %}
+      </li>
+      {% endfor %}
+    </ul>
+  </main>
 </div>

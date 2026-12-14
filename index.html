@@ -1,6 +1,185 @@
 ---
 layout: default
-title: "Sheldon Fries"
 ---
 
-{% include main.html %}
+  <header class="masthead">
+    <div>
+      <h1>Sheldon Fries</h1>
+      <p class="role">Senior Software Engineer at ElevateGeo</p>
+      <p class="intro">I build full-stack geospatial systems for clients in the transportation sector, mostly with TypeScript, React, and C#/.NET. Eight years in the industry so far, splitting my time between Toronto and Vancouver.</p>
+      <div class="actions">
+        <a href="/assets/Resume.pdf" target="_blank" rel="noopener"><svg class="icon"><use href="#i-file-lines"/></svg>Resume</a>
+        <a href="https://github.com/sheldonfries" target="_blank" rel="noopener"><svg class="icon"><use href="#i-github"/></svg>GitHub</a>
+        <a href="https://www.linkedin.com/in/sheldonfries/" target="_blank" rel="noopener"><svg class="icon"><use href="#i-linkedin"/></svg>LinkedIn</a>
+        <a href="mailto:me@sheldonfries.com"><svg class="icon"><use href="#i-envelope"/></svg>Email</a>
+      </div>
+    </div>
+    <figure class="map">
+      {% include locator-map.svg %}
+    </figure>
+  </header>
+
+  <div class="layout">
+    <nav class="index" aria-label="Sections">
+      <ol>
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#work">Research &amp; projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ol>
+    </nav>
+
+    <main>
+      <section id="about">
+        <h2>About</h2>
+        <p>I'm a software developer with a passion for crafting innovative and efficient solutions. I specialize in creating robust applications and delivering scalable and maintainable software. With years of experience in full-stack development, I thrive at the intersection of problem-solving, collaboration, and mentoring. My approach to development emphasizes best practices, continuous learning, and a focus on user-centric design.</p>
+        <p>Currently, I'm a Senior Software Engineer at ElevateGeo, specializing in geospatial solutions for clients in the transportation sector. I design and develop full-stack geospatial data systems and applications using TypeScript, React, and C#/.NET. Partnering with project managers and other stakeholders, I define requirements and design implementations that align with client objectives.</p>
+        <p>Previously, I've worked at Rizing Geospatial as a Senior Developer, Esri Canada as a Developer and Canadian Web Hosting as a Junior Programmer. I completed my Bachelor's degree in Computer Science after studying at Simon Fraser University and Langara College.</p>
+        <p>In my free time, I enjoy lifting, video games, and watching/playing sports.</p>
+      </section>
+
+      <section id="experience">
+        <h2>Experience</h2>
+        <ol class="timeline">
+          <li>
+            <span class="when small">2025–Present</span>
+            <div>
+              <h3>Senior Software Engineer <span class="org">· ElevateGeo</span></h3>
+              <p>Design and develop full-stack geospatial applications for clients using TypeScript, React, and C#/.NET. Integrate and customize ArcGIS platform capabilities to support mapping, routing, and spatial data visualization. Develop RESTful APIs and backend services to support real-time geospatial data processing and analytics.</p>
+              <p class="stack">TypeScript, React, C#/.NET, ArcGIS, SQL</p>
+            </div>
+          </li>
+          <li>
+            <span class="when small">2021–2025</span>
+            <div>
+              <h3>Senior Developer <span class="org">· Rizing Geospatial</span></h3>
+              <p>Collaborate with clients to provide geospatial solutions for a variety of industries, including oil &amp; gas and transportation. Create Python &amp; .NET programs to manipulate and maintain client geospatial data. Work with project managers to define requirements and design implementations for client projects. Train and mentor team of junior developers on geospatial development and SOLID principles.</p>
+              <p class="stack">Python, ArcGIS, TypeScript, C#/.NET, SQL</p>
+            </div>
+          </li>
+          <li>
+            <span class="when small">2019–2021</span>
+            <div>
+              <h3>Developer <span class="org">· Esri Canada</span></h3>
+              <p>Developed and maintained web applications for clients using Angular/TypeScript. Wrote automation scripts in Python to aide team members in 3D building model digitization process. Utilized the ArcGIS API to build web applications containing 3D geographic models with interactive features. Collected data from external sources to create visualizations on top of 3D models.</p>
+              <p class="stack">TypeScript, Angular, ArcGIS, Python, C#/.NET</p>
+            </div>
+          </li>
+          <li>
+            <span class="when small">2018–2019</span>
+            <div>
+              <h3>Junior Programmer <span class="org">· Canadian Web Hosting</span></h3>
+              <p>Focused on front-end and back-end aspects of projects, from designing the layout and CSS of websites to managing databases and writing logic for applications. Leveraged knowledge in Full Stack web development, Git, algorithms &amp; data structures, JavaScript, and debugging with Chrome Dev Tools.</p>
+              <p class="stack">JavaScript, Angular, React, HTML/CSS, jQuery</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section id="education">
+        <h2>Education</h2>
+        <ol class="timeline">
+          <li>
+            <span class="when small">2018–2020</span>
+            <div>
+              <h3>BSc, Computing Science <span class="org">· Simon Fraser University</span></h3>
+              <p>Programming coursework in algorithms &amp; data structures, operating systems, networking, databases, machine learning, and software engineering. Dean’s Honour Roll: Spring 2020.</p>
+            </div>
+          </li>
+          <li>
+            <span class="when small">2015–2017</span>
+            <div>
+              <h3>BSc, Computer Science <span class="org">· Langara College</span></h3>
+              <p>Dean’s Honour Roll: Spring 2016, Fall 2016.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section id="work">
+        <h2>Research &amp; projects</h2>
+        <ul class="work">
+          <li>
+            <span class="kind small">Research</span>
+            <div>
+              <a href="/blog/Detecting-Tweet-Sentiment-Ordinal_Classification/">Detecting Tweet Sentiment</a>
+              <p>Natural Language Processing research project exploring the classification of tweets into sentiment groups.</p>
+            </div>
+          </li>
+          <li>
+            <span class="kind small">Research</span>
+            <div>
+              <a href="/blog/C-TIP-Total-Infected-Prediction-COVID-19/">COVID-19 SIR Projection</a>
+              <p>Biomedical Computing research project investigating the spread of COVID-19 and modeling scenarios using a SIR model.</p>
+            </div>
+          </li>
+          <li>
+            <span class="kind small">Web app</span>
+            <div>
+              <a href="https://sheldonfries.com/transit">Metro Vancouver Transit</a>
+              <p>Angular application that leverages the Translink (Metro Vancouver transit authority) API to pull information on nearby buses and trains.</p>
+            </div>
+          </li>
+          <li>
+            <span class="kind small">Tool</span>
+            <div>
+              <a href="https://github.com/sheldonfries/TOSDataPuller">TOSDataPuller</a>
+              <p>Interface that pulls data from ThinkOrSwim and dumps to CSV files.</p>
+            </div>
+          </li>
+          <li>
+            <span class="kind small">Tool</span>
+            <div>
+              <a href="https://github.com/sheldonfries/nhl-study">NHL Player Study</a>
+              <p>Scrapes player and game data from NHL.com to be used in studies on players and prospects.</p>
+            </div>
+          </li>
+        </ul>
+
+        <details class="archive">
+          <summary><h3>Archive</h3><span class="small">No longer maintained</span></summary>
+        <ul class="work">
+          <li>
+            <span class="kind small">Android</span>
+            <div>
+              <span class="title">HIIT Timer</span>
+              <p>A simple, easy-to-use timer for HIIT/Tabata workouts, with alternating work and rest reps and an optional start delay.</p>
+            </div>
+          </li>
+          <li>
+            <span class="kind small">Android</span>
+            <div>
+              <span class="title">Goofspiel</span>
+              <p>A simple card game for two or more players, where each player bids cards from their own suit to win the Spades.</p>
+            </div>
+          </li>
+          <li>
+            <span class="kind small">Android</span>
+            <div>
+              <span class="title">Jumpy Cat</span>
+              <p>An Android game.</p>
+            </div>
+          </li>
+          <li>
+            <span class="kind small">Web app</span>
+            <div>
+              <span class="title">Hockey Calculator</span>
+              <p>A hockey calculator web app.</p>
+            </div>
+          </li>
+        </ul>
+        </details>
+      </section>
+
+      <section id="contact">
+        <h2>Contact</h2>
+        <ul class="contact">
+          <li><a href="mailto:me@sheldonfries.com"><svg class="icon"><use href="#i-envelope"/></svg>me@sheldonfries.com</a></li>
+          <li><a href="https://github.com/sheldonfries" target="_blank" rel="noopener"><svg class="icon"><use href="#i-github"/></svg>github.com/sheldonfries</a></li>
+          <li><a href="https://www.linkedin.com/in/sheldonfries/" target="_blank" rel="noopener"><svg class="icon"><use href="#i-linkedin"/></svg>linkedin.com/in/sheldonfries</a></li>
+          <li><a href="https://play.google.com/store/apps/developer?id=Sheldon+Fries&amp;hl=en" target="_blank" rel="noopener"><svg class="icon"><use href="#i-android"/></svg>Google Play</a></li>
+        </ul>
+      </section>
+    </main>
+  </div>

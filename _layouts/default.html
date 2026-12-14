@@ -1,12 +1,14 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <link rel="stylesheet" href="/css/about.css">
-    {% include head.html %}
-  </head>
-  <body>
-      <div class="container">
-        {{ content }}
-      </div>
-  </body>
+<html lang="en">
+<head>
+{% include head.html %}
+</head>
+<body>
+{% include icons.svg %}
+<div class="sheet">
+{{ content }}
+{% include footer.html %}
+</div>
+<script src="/assets/site.js"></script>
+</body>
 </html>

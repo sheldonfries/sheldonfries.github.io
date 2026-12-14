@@ -2,9 +2,10 @@
 layout: post
 title: Detecting Tweet Sentiment by Ordinal Classification
 thumbnail: https://pixy.org/src2/576/5760487.jpg
+kind: Research
+authors: Sheldon Fries, Heidi Tong, Yi-Hsuan Lo
+description: Natural Language Processing research project exploring the classification of tweets into sentiment groups.
 ---
-
-Sheldon Fries, Heidi Tong, Yi-Hsuan Lo
 
 
 # Motivation
