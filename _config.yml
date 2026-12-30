@@ -13,6 +13,22 @@ kramdown:
 
 plugins:
   - jekyll-sitemap
+  - jekyll-seo-tag
+
+# Link previews (jekyll-seo-tag)
+author: Sheldon Fries
+twitter:
+  card: summary_large_image
+social:
+  name: Sheldon Fries
+  links:
+    - https://github.com/sheldonfries
+    - https://www.linkedin.com/in/sheldonfries/
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /images/og.png
 
 # Images for the unpublished posts in _hidden_posts/
 exclude:
